@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Member Login - Welcome</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: Tahoma, Verdana, Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      color: #eaf2ff;
+      background: #003366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 380px;
+      background: #f2f2f2;
+      border: 2px solid #ffffff;
+      outline: 2px solid #1b4f8a;
+      padding: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .topbar {
+      background: linear-gradient(#2f74c7, #0f4ea0);
+      color: #ffffff;
+      padding: 12px 14px 10px;
+      border-bottom: 2px solid #ffffff;
+      font-weight: bold;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #003366;
+      margin: 14px 12px 8px;
+      font-family: Tahoma, Verdana, Arial, sans-serif;
+    }
+
+    .marquee-wrap {
+      overflow: hidden;
+      margin: 0 12px 12px;
+      border: 1px solid #1b4f8a;
+      background: #ffffff;
+      padding: 6px 0;
+    }
+    .marquee {
+      display: inline-block;
+      padding-left: 100%;
+      white-space: nowrap;
+      animation: scroll 18s linear infinite;
+      color: #cc0000;
+      font-size: 12px;
+    }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #9db7d6;
+      margin: 10px 12px 14px;
+    }
+
+    .form label {
+      display: block;
+      color: #003366;
+      margin-bottom: 4px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .form input {
+      width: 100%;
+      padding: 8px 10px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      font-family: Tahoma, Verdana, Arial, sans-serif;
+      background: #ffffff;
+      border: 2px inset #cfcfcf;
+      color: #000000;
+    }
+    .form input:focus {
+      outline: 1px dotted #1b4f8a;
+    }
+
+    .form button {
+      width: 100%;
+      padding: 10px 16px;
+      margin-top: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      font-family: Tahoma, Verdana, Arial, sans-serif;
+      color: #000000;
+      background: #c0c0c0;
+      border: 2px solid;
+      border-color: #ffffff #555555 #555555 #ffffff;
+      cursor: pointer;
+    }
+    .form button:hover {
+      background: #d0d0d0;
+    }
+    .form button:active {
+      border-color: #555555 #ffffff #ffffff #555555;
+    }
+
+    .content {
+      padding: 0 12px 14px;
+    }
+
+    .links {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+    .links a {
+      color: #0f4ea0;
+      text-decoration: underline;
+    }
+    .links a:visited { color: #5a2ea6; }
+
+    .counter {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 12px;
+      color: #003366;
+    }
+    .counter span { color: #cc0000; }
+
+    .footer {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 11px;
+      color: #1b4f8a;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="topbar">Example Network</div>
+    <h1 class="title">Member Login</h1>
+
+    <div class="marquee-wrap">
+      <div class="marquee">Welcome! Please sign in to continue. Best viewed at 1024×768 in Internet Explorer 6.0 or Netscape 7. ★★★</div>
+    </div>
+
+    <hr />
+
+    <div class="content">
+      <form class="form" action="#" method="post" autocomplete="on">
+        <label for="user">Username:</label>
+        <input type="text" id="user" name="user" autocomplete="username" required />
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" autocomplete="current-password" required />
+
+        <button type="submit">Sign In</button>
+      </form>
+
+      <div class="links">
+        <a href="#" onclick="return false;">Forgot password?</a>
+        <a href="#" onclick="return false;">Create an account</a>
+      </div>
+
+      <p class="counter">You are visitor #<span>008842</span></p>
+
+      <p class="footer">© 2002 Example Network · Best viewed with Internet Explorer 6.0+</p>
+    </div>
+  </div>
+
+  <script src="./login.js"></script>
+</body>
+</html>
